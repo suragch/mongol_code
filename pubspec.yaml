@@ -1,6 +1,6 @@
 name: mongol_code
 description: Unicode conversion package for traditional Mongolian scripts
-version: 1.0.5
+version: 1.0.6
 homepage: https://github.com/suragch/mongol_code
 
 environment:

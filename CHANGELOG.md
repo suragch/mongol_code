@@ -1,3 +1,8 @@
+## 1.0.6
+
+- Update linter version and 
+- Example project to use material_ui
+
 ## 1.0.5
 
 - Remove link to GB/T+25914-2023 PDF file. Apparently the standards committee doesn't want it publicly published yet.
