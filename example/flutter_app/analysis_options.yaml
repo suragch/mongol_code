@@ -5,3 +5,7 @@ linter:
 
 formatter:
   page_width: 80
+analyzer:
+  exclude:
+    - build/**
+    - macos/**

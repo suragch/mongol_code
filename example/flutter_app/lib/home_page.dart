@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_app/detail_pages/suffix_page.dart';
 import 'package:flutter_app/detail_pages/two_page.dart';
 import 'package:flutter_app/detail_pages/words_page.dart';

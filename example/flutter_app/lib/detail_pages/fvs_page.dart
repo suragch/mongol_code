@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:mongol_code/mongol_code.dart';
 
 class FvsPage extends StatefulWidget {
